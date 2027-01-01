@@ -1,0 +1,6 @@
+{
+  "name": "Harborline CodeQL for Go",
+  "description": "Code scanning for Go services. Runs go generate and go build so that generated code is analysed.",
+  "categories": ["Code Scanning", "Go"],
+  "filePatterns": ["go.mod$"]
+}
